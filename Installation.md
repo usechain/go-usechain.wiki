@@ -4,4 +4,4 @@ Follow the appropriate link below to find installation instructions for your pla
 - [Installation Instructions for Windows](Installation Instructions for Windows)
 - [Installation Instructions for Linux/Unix](https://github.com/usechain/go-usechain/wiki/Installation-Instructions-for-LINUX)
 - [Usage instructions for Docker](Usage instructions for Docker)
-- Release Download Page(https://github.com/usechain/go-usechain/releases/tag/v0.2)
+- [Release Download Page](https://github.com/usechain/go-usechain/releases/tag/v0.2)
