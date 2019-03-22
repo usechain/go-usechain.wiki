@@ -1,0 +1,1 @@
+This page describes how to set up a local cluster of nodes, advise how to make it private
