@@ -5,7 +5,9 @@
 
 [Installing Usechain](Installation)
 
-[Developers' Guide](开发者手册)
+[Private Chain](开发者手册)
+
+[Moonet Testnet](开发者手册)
 
 ### tools
 
