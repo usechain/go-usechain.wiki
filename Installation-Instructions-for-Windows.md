@@ -11,21 +11,24 @@ C:\Windows\system32> choco install golang
 C:\Windows\system32> choco install mingw
 ```
 
+Install latest distribution of [Go](https://golang.org/dl/) if you don't have it already.
+
 # Building from source
 
 ## Building Used (command line client)
 
 Clone the repository to a directory of your choosing:
 ```shell
-D:\> git clone https://github.com/usechain/go-usechain.git
+D:\> mkdir %GOPATH%\src\github.com\usechain
+D:\> git clone https://github.com/usechain/go-usechain.git %GOPATH%\src\github.com\usechain
 ```
 
-Install latest distribution of [Go](https://golang.org/dl/) if you don't have it already.
 
 Finally, build the `used` program using the following command
 ```shell
-D:\> cd workspace\src\github.com\usechain\go-usechain
-D:\> make used
+D:\> cd %GOPATH%\src\github.com\usechain\go-usechain
+D:\> go get -u -v golang.org/x/net/context
+D:\> go install -v ./cmd/used
 ```
 
-You can now run build\bin\used to start your node.
+You can now run %GOPATH%\bin\used to start your node.
