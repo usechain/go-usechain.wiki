@@ -1,6 +1,6 @@
 Follow the appropriate link below to find installation instructions for your platform.
 
-- [Installation Instructions for Mac OS X](Installation Instructions for Mac)
+- [Installation Instructions for Mac OS X](https://github.com/usechain/go-usechain/wiki/Installation-Instructions-for-Mac)
 - [Installation Instructions for Windows](Installation Instructions for Windows)
 - [Installation Instructions for Linux/Unix](Installation Instructions for centos/unbuntu)
 - [Usage instructions for Docker](Usage instructions for Docker)
