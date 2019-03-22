@@ -5,7 +5,7 @@
 
 [Installing Usechain](Installation)
 
-[Private Chain](开发者手册)
+[PrivateNetWork](Setting up private network or local cluster)
 
 [Moonet Testnet](开发者手册)
 
