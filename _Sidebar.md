@@ -1,7 +1,7 @@
 [用户操作手册](用户操作手册)
 ### Install and build
 
-[Installing Usechain](安装手册)
+[Installing Usechain](Installation Instructions)
 
 [Developers' Guide](开发者手册)
 
