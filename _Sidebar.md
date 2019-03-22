@@ -5,7 +5,7 @@
 
 [Installing Usechain](Installation)
 
-[PrivateNetWork](Setting up private network or local cluster)
+[PrivateNetWork](https://github.com/usechain/go-usechain/wiki/Setting-up-private-network-or-local-cluster)
 
 [Moonet Testnet](开发者手册)
 
