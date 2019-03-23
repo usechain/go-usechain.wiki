@@ -1,15 +1,15 @@
-This page describes how to set up a local cluster of nodes, advise how to make it private, and how to hook up your nodes on the use-netstat network monitoring app. A fully controlled use network is useful as a backend for network integration testing (core developers working on issues related to networking/blockchain synching/message propagation, etc or DAPP developers testing multi-block and multi-user scenarios).
+This page describes how to set up a local cluster of nodes and advise how to make it private. A fully controlled use network is useful as a backend for network integration testing (core developers working on issues related to networking/blockchain synching/message propagation, etc or DAPP developers testing multi-block and multi-user scenarios).
 
 We assume you are able to build `used` following the [build instructions](https://github.com/usechain/go-usechain/wiki/Building-Usechain)
 
 # Private network
-An Ethereum network is a private network if the nodes are not connected to the main network nodes. In this context private only means reserved or isolated, rather than protected or secure.
+An Usechain network is a private network if the nodes are not connected to the main network nodes. In this context private only means reserved or isolated, rather than protected or secure.
 
 # Choosing A Network ID
-Since connections between nodes are valid only if peers have identical protocol version and network ID, you can effectively isolate your network by setting either of these to a non default value. We recommend using the `--networkid` command line option for this. Its argument is an integer, the main network has id 1 (the default) and the test network(moonet) has id 2. So if you supply your own custom network ID which is different than the main/test network your nodes will not connect to other nodes and form a private network.
+Since connections between nodes are valid only if peers have identical protocol version and network ID, you can effectively isolate your network by setting either of these to a non default value. We recommend using the `--networkid` command line option for this. Its argument is an integer, the main network has id 1 (the default) and the moonet network has id 2. So if you supply your own custom network ID which is different than the main or moonet network your nodes will not connect to other nodes and form a private network.
 
 # Creating The Genesis Block
-Every blockchain starts with the genesis block. When you run geth with default settings for the first time, the main net genesis block is committed to the database. For a private network, you usually want a different genesis block.
+Every blockchain starts with the genesis block. When you run used with default settings for the first time, the main net genesis block is committed to the database. For a private network, you usually want a different genesis block.
 
 To facilitate setting up the private network, we provide a `genesisSingle.json` file available in the `./buidl/config` directory
 
@@ -33,7 +33,7 @@ Before you start running a private miner,you need a account first:
 >personal.newAccount("123456")
 ```
 
-"123456" is your account's password,and then you need unlock the account:
+"123456" is your account's password,and then you should unlock the account:
 
 ```
 >personal.unlockAccount(use.accounts[0],"123456",0)
@@ -59,3 +59,5 @@ With the bootnode operational and externally reachable (you can try telnet <ip> 
 ```
 ./used --networkid=15 --datadir=usechainData --bootnodes <bootnode-enode-url-from-above>
 ```
+
+With these steps, you will set up a private network and start single node mining.
