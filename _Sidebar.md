@@ -27,6 +27,6 @@
 
 [Transaction & Smart Contract](https://github.com/usechain/go-usechain/wiki/Transaction-&-Smart-Contract)
 
-### tools
+### Tools
 
 [区块浏览器](http://129.211.87.222:8550/#/explorer)
