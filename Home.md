@@ -14,6 +14,6 @@ Main entry points:
 - [Miner Manual](https://github.com/usechain/go-usechain/wiki/Miner)
 - [RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
 - [Identity Verification](https://github.com/usechain/go-usechain/wiki/Identity-Verification)
-- [tools](http://129.211.87.222:8550/#/explorer)
+- [Tools](http://129.211.87.222:8550/#/explorer)
 
 Sidebar lists all pages.
