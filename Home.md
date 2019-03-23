@@ -4,7 +4,7 @@ Usechain is the world's first mirror identity blockchain that achieves the corre
 
 The Usechain public blockchain mainnet(Alpha) goes online on March 31th, 2019. At present, it implements identity verification, encryption algorithm, stealth function, committee, RPOW algorithm and block explorer, etc.
 
-Usechain is developed based on Ethereum and is well compatible with Ethereum. Most of the operations, if not specified, can refer to the [Ethereum Documentation].(https://github.com/ethereum/wiki/wiki).
+Usechain is developed based on Ethereum and is well compatible with Ethereum. Most of the operations, if not specified, can refer to the [Ethereum Documentation](https://github.com/ethereum/wiki/wiki).
 
 In the future, we will make better optimization in terms of identity, to achieve higher transaction performance and provide basic financial functions to support large-scale ecological applications.
 
