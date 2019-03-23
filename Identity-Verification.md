@@ -46,7 +46,7 @@ Usechain金融公链为用户提供最终救济渠道。
 
 ## 身份关系
 
-![](![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic4.jpg))
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic4.jpg)
 
 超级委员会主要是链上事务决策处理。超级委员会为符合条件的节点选举产生。
 
@@ -62,14 +62,8 @@ Usechain金融公链为用户提供最终救济渠道。
 超级委员会简称委员会，是Usechain链上决策机构和执行机构。决策和执行机构没有完全分离是为了更高效率。但由于委员会由多个单位组成，所以是集体决策。
 
 委员会成员必须具有身份3级以上。并且具有1000万以上USE的锁仓。根据锁仓额排序。
-```
-graph TD
-B[超级委员会]
 
-B-->F[Usechain委员1]
-B-->G[Usechain委员...]
-B-->H[Usechain委员n]
-```
+
 ## 委员会组成
 
 一共由5-11个节点构成。开始时由5个委员组成，随着治理结构完善逐渐补充，到11个.
@@ -77,6 +71,8 @@ B-->H[Usechain委员n]
 Usechain委员由线上选举产生。
 
 委员不足时，Usechain基金会可以指定执行委员会代表，技术委员会代表等直接担任线上节点，后续全部改为选举。
+
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic5.jpg)
 
 ### 委员会成员
 
