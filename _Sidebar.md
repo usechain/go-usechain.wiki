@@ -12,6 +12,9 @@
 ### Usage And Interface
 [Command Line Options]()
 
+### Technical Detail
+[RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
+
 ### tools
 
 [区块浏览器](http://129.211.87.222:8550/#/explorer)
