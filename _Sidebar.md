@@ -14,6 +14,10 @@
 
 ### Technical Detail
 [RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
+[Account-Management](https://github.com/usechain/go-usechain/wiki/Account-Management)
+[Identity-Verification](https://github.com/usechain/go-usechain/wiki/Identity-Verification)
+[Transaction-&-Smart-Contract](https://github.com/usechain/go-usechain/wiki/Transaction-&-Smart-Contract)
+
 
 ### tools
 
