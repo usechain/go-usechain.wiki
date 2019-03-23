@@ -9,15 +9,25 @@
 基于身份认证系统的基础之上， Usechain与其他公链系统最大的区别在于链上身份是稀有的，且在最理想的情况下，每一个真实有效的身份只会对应一个挖矿的主地址。参与挖矿的身份数量能否作为类似“权益”的凭据？通过链上身份的签名产生前向相关的伪随机数，挑选出矿工进行出块，通过身份支持进行主链的分叉裁剪。
 
 ### 基本算法思路
+算法主要分为两大部分：VRF算法和移动检查点机制
+
+#### VRF算法
 r代表区块高度，Qr为第r个区块的特殊数据，计算公式为
+
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/formula1.jpg)
 
 其中为r-1区块的矿工地址, 为r-1区块矿工用自己的私钥对进行签名产生的签名数据。
 
-伪随机数产生过程
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic1.jpg)
+
+* 伪随机数产生过程
 当区块r-1被打包广播至全网时，所有的矿工计算得到当前区块的Qr值，假使所以的矿工都是在一个有序的集合中且具有连续各不相同的ID信息，总数为N。通过公式
 
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/formula2.jpg)
 
-算出本轮获得出块权的矿工, 由此ID的矿工进行本轮的出块。考虑此ID的矿工不在线或者网络延时导致的数据延迟，在等待nλ时间后，（考虑同谋在连续ID上收益变少，改为）的矿工可以有权利出块。其中
+算出本轮获得出块权的矿工ID_Target, 由此ID的矿工进行本轮的出块。考虑此ID的矿工不在线或者网络延时导致的数据延迟，在等待nλ时间后，ID_nλ的矿工可以有权利出块。其中
 
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/formula3.jpg)
 
-同时，如果不是矿工出块，而是由矿工出块的话，在其后续链上，会随机挑选部分矿工暂时不能加入挖矿，具体细节参见3.2节。
+#### 移动检查点机制
+
