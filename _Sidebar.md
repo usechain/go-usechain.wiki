@@ -12,6 +12,7 @@
 ### Usage And Interface
 
 [Command Line Options]()
+[Miner](https://github.com/usechain/go-usechain/wiki/Miner)
 
 ### Technical Detail
 
