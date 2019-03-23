@@ -21,6 +21,8 @@
 
 [Account Management](https://github.com/usechain/go-usechain/wiki/Account-Management)
 
+[Miner Management](https://github.com/usechain/go-usechain/wiki/Miner-Management)
+
 [Identity Verification](https://github.com/usechain/go-usechain/wiki/Identity-Verification)
 
 [Transaction & Smart Contract](https://github.com/usechain/go-usechain/wiki/Transaction-&-Smart-Contract)
