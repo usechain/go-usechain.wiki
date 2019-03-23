@@ -21,6 +21,7 @@ r代表区块高度，Qr为第r个区块的特殊数据，计算公式为
 ![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic1.jpg)
 
 * 伪随机数产生过程
+
 当区块r-1被打包广播至全网时，所有的矿工计算得到当前区块的Qr值，假使所以的矿工都是在一个有序的集合中且具有连续各不相同的ID信息，总数为N。通过公式
 
 ![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/formula2.jpg)
@@ -30,4 +31,23 @@ r代表区块高度，Qr为第r个区块的特殊数据，计算公式为
 ![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/formula3.jpg)
 
 #### 移动检查点机制
+
+在正常的出块规则，再添加上验证者投票机制，以解决长程攻击问题。通过设置一个区块周期，暂定为10块，每经过一个周期就对目前的主链进行一次投票确认，超过2/3票数的分叉链被确认为主链，确认点之前的区块不可被篡改。
+
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic2.jpg)
+
+验证者节点引入，避免了攻击者在确认点之前进行长程攻击，同时任何矿工也不会在分叉点之前的分叉上继续出块。
+
+* 具体实现：
+每隔10个区块，usechain必须产生一个“检查点”区块，该区块不打包普通交易，只会打包投票信息。在轮到出“检查点”区块时，委员会节点针对目前网络中存在的分叉进行投票，至于如何让大部分诚实节点（假设委员会点超过2/3的节点是诚实的）选择同一条链呢？
+
+首先存在的分叉链的长度必然是相等的，否则部分分叉不可能进入“检查点”投票阶段。在长度相等的条件下，投票基于以下原则：
+
+    1. 拥有第一匹配位矿工（Qr第一次匹配的矿工）数量较多的分叉，获得投票；
+
+    2. 若拥有相同的第一匹配矿工，检查点前连续的第一匹配位矿工越多，获得投票；
+
+    3. 若还是相等，检查点前一个区块的hash最大的链，获得投票。
+
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic3.jpg)
 
