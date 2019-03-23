@@ -14,58 +14,48 @@ Every blockchain starts with the genesis block. When you run geth with default s
 To facilitate setting up the private network, we provide a `genesisSingle.json` file available in the `./buidl/config` directory
 
 To create a database that uses this genesis block, run the following command. This will import and set the canonical genesis block for your chain.
-
-`./used --datadir ./usechainData init ../config/genesisSingle.json`
+```bash
+./used --datadir ./usechainData init ../config/genesisSingle.json
+```
 
 # Starting Up Your First Nodes
 Now,you can start up your first nodes by:
-
-`./used --networkid=15 --datadir=usechainData console`
+```bash
+./used --networkid=15 --datadir=usechainData console
+```
 
 Since your network will be completely cut off from the main and test networks, you'll also need to configure a miner to process transactions and create new blocks for you.
 
 # Running A Private Miner
 Before you start running a private miner,you need a account first:
 
-`>personal.newAccount("123456")`
+```
+>personal.newAccount("123456")
+```
 
 "123456" is your account's password,and then you need unlock the account:
 
-`>personal.unlockAccount(use.accounts[0],"123456",0)`
+```
+>personal.unlockAccount(use.accounts[0],"123456",0)
+```
 
 then you can run a private miner:
 
-`>miner.start()`
+```
+>miner.start()
+```
 
 # Network Connectivity
 With all nodes that you want to run initialized to the desired genesis state, you'll need to start a bootstrap node that others can use to find each other in your network and/or over the internet. You can use the node above as a bootstrap node.First you need to know the node's nodeInfo:
-`>admin.nodeIfo`
 
+```
+>admin.nodeIfo.enode
 
-`{`
-  `enode: "enode://74f0eadf83c2d6c858fdb2d4ec6ff258907d81109d47a19312b24f6dd6b90b1c01b7ae26a50dd80cd96c4dc9bff8750ecbf2cf044aca4ecae9ebd98347659128@[::]:40404",`
-  `id: "74f0eadf83c2d6c858fdb2d4ec6ff258907d81109d47a19312b24f6dd6b90b1c01b7ae26a50dd80cd96c4dc9bff8750ecbf2cf044aca4ecae9ebd98347659128",`
-  `ip: "::",`
-  `listenAddr: "[::]:40404",`
-  `name: "used/v0.0.1-use-b1ef7b38/linux-amd64/go1.10",`
-  `ports: {`
-    `discovery: 40404,`
-    `listener: 40404`
-  `},`
-  `protocols: {`
-    `eth: {`
-      `config: {`
-        `chainId: 2,`
-        `eip150Hash: "0x0000000000000000000000000000000000000000000000000000000000000000"`
-      `},`
-      `difficulty: 45125,`
-      `genesis: "0x60fbfc5cfa93f445707662b4f9ee74b8df04227303c35af9a6b6a1ab32b9f699",`
-      `head: "0x11be636beac54849423f29db7112d4fb7e9b0ed4296ee24e8742e2e965a7ff7e",`
-      `network: 2`
-    `}`
-  `}`
-`}`
+"enode://74f0eadf83c2d6c858fdb2d4ec6ff258907d81109d47a19312b24f6dd6b90b1c01b7ae26a50dd80cd96c4dc9bff8750ecbf2cf044aca4ecae9ebd98347659128@[::]:40404"
+```
 
 With the bootnode operational and externally reachable (you can try telnet <ip> <port> to ensure it's indeed reachable), start every subsequent Used node pointed to the bootnode for peer discovery via the --bootnodes flag. It will probably also be desirable to keep the data directory of your private network separated, so do also specify a custom --datadir flag.
 
-`./used --networkid=15 --datadir=usechainData --bootnodes <bootnode-enode-url-from-above>`
+```
+./used --networkid=15 --datadir=usechainData --bootnodes <bootnode-enode-url-from-above>
+```
