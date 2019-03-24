@@ -9,7 +9,7 @@ Usechain is developed based on Ethereum and is well compatible with Ethereum. Mo
 In the future, we will make better optimization in terms of identity, to achieve higher transaction performance and provide basic financial functions to support large-scale ecological applications.
 
 Main entry points:
-- [Usechain alpha说明](usechain_alpha_notes) 
+- [Usechain 相关策略说明](usechain_notes) 
 - [用户操作手册](用户操作手册)
 - [Install and build](https://github.com/usechain/go-usechain/wiki/Installation)
 - [Miner Manual](https://github.com/usechain/go-usechain/wiki/Miner)
