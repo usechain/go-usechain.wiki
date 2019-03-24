@@ -1,5 +1,7 @@
 # KYC
-流程图
+## 流程图
+
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/kyc_flow@2x.png)
 ```
 graph LR
 A[节点钱包]-->|KYC认证|CA
@@ -8,7 +10,10 @@ A[节点钱包]-->|交易|B[节点矿工]
 B[节点矿工]-->|注册|C[委员会]
 C[委员会]-->|裁决|B[节点矿工]
 ```
-时序图
+
+## 时序图
+
+![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/kyc_timeline@2x.png)
 ```
 sequenceDiagram
 
