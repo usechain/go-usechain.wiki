@@ -11,7 +11,7 @@ In the future, we will make better optimization in terms of identity, to achieve
 Main entry points:
 - [Usechain 相关策略说明](usechain_notes) 
 - [General information](General-information)
-- [用户操作手册](用户操作手册)
+- [用户操作手册Moonet](用户操作手册(Moonet))
 - [Install and build](https://github.com/usechain/go-usechain/wiki/Installation)
 - [Miner Manual](https://github.com/usechain/go-usechain/wiki/Miner)
 - [RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
