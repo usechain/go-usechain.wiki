@@ -10,11 +10,11 @@ In the future, we will make better optimization in terms of identity, to achieve
 
 Main entry points:
 - [Usechain 相关策略说明](usechain_notes) 
+- [General information](General-information)
 - [用户操作手册](用户操作手册)
 - [Install and build](https://github.com/usechain/go-usechain/wiki/Installation)
 - [Miner Manual](https://github.com/usechain/go-usechain/wiki/Miner)
 - [RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
-- [General information](General-information)
 - [Tools](http://129.211.87.222:8550/#/explorer)
 
 Sidebar lists all pages.
