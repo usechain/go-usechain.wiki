@@ -23,7 +23,7 @@
 
 [Miner Management](https://github.com/usechain/go-usechain/wiki/Miner-Management)
 
-[Identity Verification](https://github.com/usechain/go-usechain/wiki/Identity-Verification)
+[Identity Verification](https://github.com/usechain/go-usechain/wiki/General-information)
 
 [Transaction & Smart Contract](https://github.com/usechain/go-usechain/wiki/Transaction-&-Smart-Contract)
 
