@@ -16,7 +16,7 @@ r代表区块高度，Qr为第r个区块的特殊数据，计算公式为
 
 ![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/formula1.jpg)
 
-其中为r-1区块的矿工地址, 为r-1区块矿工用自己的私钥对进行签名产生的签名数据。
+其中为r-1区块的矿工地址, 为r-1区块矿工用自己的私钥对进行签名产生的签名数据。（类似于常规签名算法，区别在于移除随机性种子，使得单个签名者对相同的明文两次签名签出的数据是一样的）
 
 ![](https://raw.githubusercontent.com/wiki/usechain/go-usechain/pic1.jpg)
 
