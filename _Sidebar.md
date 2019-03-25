@@ -5,8 +5,6 @@
 
 [PrivateNetWork](https://github.com/usechain/go-usechain/wiki/Setting-up-private-network-or-local-cluster)
 
-[Moonet Testnet](https://github.com/usechain/go-usechain/wiki/Moonet-Testnet)
-
 ### Usage And Interface
 
 [用户操作手册Moonet](https://github.com/usechain/go-usechain/wiki/%E7%94%A8%E6%88%B7%E6%93%8D%E4%BD%9C%E6%89%8B%E5%86%8C(Moonet))
