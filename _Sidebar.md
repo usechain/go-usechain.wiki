@@ -15,6 +15,8 @@
 
 [Miner Manual](https://github.com/usechain/go-usechain/wiki/Miner)
 
+[Mainnet测试币领取](https://github.com/usechain/go-usechain/wiki/%E6%B5%8B%E8%AF%95%E5%B8%81%E9%A2%86%E5%8F%96Mainnet)
+
 ### Technical Detail
 
 [RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
