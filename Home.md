@@ -14,7 +14,7 @@ Main entry points:
 - [Install and build](https://github.com/usechain/go-usechain/wiki/Installation)
 - [Miner Manual](https://github.com/usechain/go-usechain/wiki/Miner)
 - [RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
-- [General information](General information)
+- [General information](General-information)
 - [Tools](http://129.211.87.222:8550/#/explorer)
 
 Sidebar lists all pages.
