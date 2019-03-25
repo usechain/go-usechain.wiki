@@ -45,6 +45,22 @@ true
 
 
 
+#### 查询矿工
+矿工注册后可以通过地址查询是否注册成功
+
+|  Client  | Method                                                       |
+| :------: | :----------------------------------------------------------- |
+| Console  | use.isMiner(address)                           |
+| JSON-RPC | {"method": "use_isMiner", "params": [address]} |
+
+##### Example
+
+```javascript
+> use.isMiner(address)
+```
+
+
+
 #### 开启挖矿
 
 主网中挖矿需要注册矿工 身份，测试网中不需要注册就能挖矿。
@@ -59,7 +75,7 @@ true
 ##### Example
 
 ```javascript
-> miner.start(2)
+> miner.start()
 ```
 
 
