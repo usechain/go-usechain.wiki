@@ -34,7 +34,7 @@
 			Set environment variables of golang：
 				//编辑~/.bashrc文件
 				$ vim ~/.bashrc
-				//在~/.bashrc文件中添加以下2条命令
+				//在~/.bashrc文件中添加以下4条命令
 				export GOROOT=/usr/local/go
 				export GOBIN=$GOROOT/bin
 				export PATH=$PATH:$GOBIN
