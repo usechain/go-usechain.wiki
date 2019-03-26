@@ -77,6 +77,7 @@ use.getCertifications(use.coinbase)
 ```
 
 2. 矿工注册交易
+
 矿工注册交易，必须缴纳50USE作为矿工押金
 ```
 use.minerRegister({from:use.accounts[0]})
