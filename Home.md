@@ -13,6 +13,7 @@ Main entry points:
 - [General information](General-information)
 - [用户操作手册Moonet](用户操作手册(Moonet))
 - [用户操作手册Mainnet](用户操作手册(Mainnet))
+- [用户身份认证流程图文版](https://github.com/usechain/go-usechain/wiki/%E7%94%A8%E6%88%B7%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E6%B5%81%E7%A8%8B)
 - [Install and build](https://github.com/usechain/go-usechain/wiki/Installation)
 - [Miner Manual](https://github.com/usechain/go-usechain/wiki/Miner)
 - [RPOW](https://github.com/usechain/go-usechain/wiki/RPOW)
