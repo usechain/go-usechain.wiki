@@ -75,7 +75,7 @@
 #### 3.用户下载证书
 
 ```
-./build/bin/used verify --query=idKey
+./build/bin/used verify --query=idKey(idkey为第二部返回的idkey字段，idkey长度以及样式示例：f4621755c9aeb9b763c3f015cc5bf52f)
 ```
 
 #### 4.建立新账户，解锁新账户
