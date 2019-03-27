@@ -52,7 +52,7 @@ With all nodes that you want to run initialized to the desired genesis state, yo
 With the bootnode operational and externally reachable (you can try telnet <ip> <port> to ensure it's indeed reachable), start every subsequent Used node pointed to the bootnode for peer discovery via the --bootnodes flag. It will probably also be desirable to keep the data directory of your private network separated, so do also specify a custom --datadir flag.
 
 ```
-./used --networkid=15 --datadir=usechainData --bootnodes <bootnode-enode-url-from-above>
+./used --testnet --bootnodes <bootnode-enode-url-from-above>
 ```
 
 With these steps, you will set up a private network and start single node mining.
