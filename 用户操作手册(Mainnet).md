@@ -2,32 +2,52 @@
 
 ### 源码安装
 
-```
 1）Install git
-        CentOS:
-            $ sudo yum install git
-        Ubuntu：
-	    $ apt-get install git
-        Mac:
-            $ brew install git
-        Windows:
-             Download [git](http://git-scm.com/download/win) and double-click
+
+​	CentOS:
+
+```
+	$ sudo yum install git
+```
+
+​	Ubuntu：
+
+```
+	$ apt-get install git
+```
+
+​	Mac:
+
+```
+	 $ brew install git
+```
+
+​	Windows: Download [git](https://git-scm.com/download) and double-click
+
+
 2）Install golang
 	Install latest distribution of Go if you don't have it already.
-	Download golang: https://golang.org/dl/
-	Microsoft Windows
-			Download version: 
+	Download [golang](https://golang.org/dl/).
+
+	Microsoft Windows	
+
+```
+		Download version: 
 				go1.12.1.windows-amd64.msi
-			Set environment variables of golang：
+		Set environment variables of golang：
 				c:\Users\xxx> mkdir {GOPATH}
 				c:\Users\xxx> set "GOPATH={GOPATH}"
 				c:\Users\xxx> set "Path={GOPATH}\bin;%Path%"
-	Apple macOS
-			Download version: 
+```
+
+​	Apple macOS
+
+```
+		Download version: 
 				go1.12.1.darwin-amd64.tar.gz
-			Decompression:
+		Decompression:
 				tar -C /usr/local -xzf go1.12.1.darwin-amd64.tar.gz
-			Set environment variables of golang：
+		Set environment variables of golang：
 				//编辑~/.bash_profile文件
 				localhost:~ zxy$ vim ~/.bash_profile
 				//在~/.bash_profile文件中添加以下2条命令
@@ -35,8 +55,12 @@
 				export PATH=$PATH:$GOROOT/bin
 				//使配置生效
 				localhost:~ zxy$ sorce ~/.bash_profile
-	Linux
-			Download version: 
+```
+
+​	Linux
+
+```
+		Download version: 
 				sudo tar -C /usr/local -xzf go1.12.1.linux-amd64.tar.gz
 			Set environment variables of golang：
 				//编辑~/.bashrc文件
@@ -48,12 +72,24 @@
 				export GOPATH=/home/node/go
 				//使配置生效
 				$ sorce ~/.bashrc
-3）Download the source on the git
+```
+
+3）Download the source from github
+
+```
 	$ git clone https://github.com/usechain/go-usechain.git
+```
+
 4）Compile the source code
+
+```
 	$ cd go-usechain
 	$ make used
+```
+
 5）Run the program
+
+```
 	$ ./build/bin/used console
 ```
 
@@ -67,7 +103,7 @@
 
 按照提示顺序输入身份信息，目前证件类型仅支持身份证
 
-其中身份字段设置参考：https://note.youdao.com/ynoteshare1/index.html?id=49f9b99b3092f083542b6664944f71b6&type=note#/
+信息填写可参考身份[字段设置](https://note.youdao.com/ynoteshare1/index.html?id=49f9b99b3092f083542b6664944f71b6&type=note#/)
 
 #### 2.提交认证信息到 CA 服务器
 
