@@ -13,15 +13,10 @@ Every blockchain starts with the genesis block. When you run used with default s
 
 To facilitate setting up the private network, we provide a `genesisSingle.json` file available in the `./buidl/config` directory
 
-To create a database that uses this genesis block, run the following command. This will import and set the canonical genesis block for your chain.
-```bash
-./used --datadir ./usechainData init ../config/genesisSingle.json
-```
-
 # Starting Up Your First Nodes
 Now,you can start up your first nodes by:
 ```bash
-./used --networkid=15 --datadir=usechainData console
+./used --testnet console
 ```
 
 Since your network will be completely cut off from the main and test networks, you'll also need to configure a miner to process transactions and create new blocks for you.
