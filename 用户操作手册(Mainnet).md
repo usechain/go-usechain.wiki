@@ -4,7 +4,14 @@
 
 ```
 1）Install git
-	$ apt-get install git
+        CentOS:
+            $ sudo yum install git
+        Ubuntu：
+	    $ apt-get install git
+        Mac:
+            $ brew install git
+        Windows:
+             Download [git](http://git-scm.com/download/win) and double-click
 2）Install golang
 	Install latest distribution of Go if you don't have it already.
 	Download golang: https://golang.org/dl/
