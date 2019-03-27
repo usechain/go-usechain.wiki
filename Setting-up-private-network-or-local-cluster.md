@@ -49,7 +49,7 @@ then you can run a private miner:
 With all nodes that you want to run initialized to the desired genesis state, you'll need to start a bootstrap node that others can use to find each other in your network and/or over the internet. You can use the node above as a bootstrap node.First you need to know the node's nodeInfo:
 
 ```
->admin.nodeIfo.enode
+>admin.nodeInfo.enode
 
 "enode://74f0eadf83c2d6c858fdb2d4ec6ff258907d81109d47a19312b24f6dd6b90b1c01b7ae26a50dd80cd96c4dc9bff8750ecbf2cf044aca4ecae9ebd98347659128@[::]:40404"
 ```
